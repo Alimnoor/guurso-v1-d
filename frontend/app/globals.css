@@ -1,0 +1,33 @@
+/* app/globals.css - Nuclear Option */
+@import "tailwindcss";
+
+/* Force enable dark mode variant */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Define your colors manually if needed */
+:root {
+  --color-gray-50: #f9fafb;
+  --color-gray-900: #111827;
+  --color-blue-500: #3b82f6;
+  --color-blue-800: #1e40af;
+  /* Add other colors you need */
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+/* Test with manual dark mode */
+.bg-white {
+  background-color: white;
+}
+.dark .bg-white {
+  background-color: #111827;
+}
+
+.text-gray-900 {
+  color: #111827;
+}
+.dark .text-gray-900 {
+  color: white;
+}

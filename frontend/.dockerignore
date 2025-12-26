@@ -1,0 +1,24 @@
+# Ignore node_modules (reinstalled inside Docker)
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Local environment files
+.env
+.env.local
+.env.development
+.env.production
+
+# Git and editor configs
+.git
+.gitignore
+.vscode
+.idea
+
+# OS junk files
+.DS_Store
+Thumbs.db
+
+# Build output (if you use next build)
+.next
+out
